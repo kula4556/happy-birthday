@@ -754,7 +754,7 @@ h2 {
   transition: opacity 0.4s ease;
   animation: none !important;
 }
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   #gal {
     width: 100%;
   }
