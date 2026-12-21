@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <title>A Little Birthday Surprise 🎂</title>
+    <title>Happy Birthday</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;700&family=Noto+Sans+Lao+Looped:wght@400;700&display=swap"
       rel="stylesheet"
@@ -28,12 +28,12 @@
       <header class="sc hero">
         <span class="ic card"><i data-lucide="cake">🎂</i></span>
         <h1 class="lao" lang="lo">
-          ຂອງຂວັນເຊີໄພຣສ໌ເລັກໆນ້ອຍໆສຳລັບວັນເກີດຂອງເຈົ້າ!
+          ຂອງຂວັນວັນເກີດເຊີໄພຣສ໌ເລັກໆນ້ອຍໆໃຫ້ຂອງເຈົ້າ!
         </h1>
         <p class="gr">Happy Birthday, <span data-name></span>!</p>
-        <p class="gr lao" lang="lo">ສຸກສັນວັນເກີດ ທີ່ຮັກ! ຂອງສັນ.</p>
+        <p class="gr lao" lang="lo">ສຸກສັນວັນເກີດ, ຄົນນ່າຮັກ!.</p>
         <p class="m lao" lang="lo">
-          ມື້ນີ້ເປັນວັນເກີດຂອງເຈົ້າ.ຂ້ອຍຈື່ງຢາກໃຫ້ຂອງຂວັນພິເສດນີ້ໃຫ້ເຈົ້າ.
+          ມື້ນີ້ເປັນວັນເກີດຂອງເຈົ້າ, ຂ້ອຍຈື່ງຢາກໃຫ້ຂອງຂວັນພິເສດນີ້ໃຫ້ເຈົ້າ.
         </p>
         <ul class="chips" id="chips" aria-label="Kind words"></ul>
         <div class="row">
@@ -44,7 +44,7 @@
       </header>
 
       <section class="sc" id="count" hidden aria-labelledby="t1">
-        <h2 id="t1 lao" lang="lo" class="rv">ນັບຖອຍຫຼັງສູ່ມື້ພິເສດຂອງທີ່ຮັກ</h2>
+        <h2 id="t1" lang="lo" class="rv">ນັບຖອຍຫຼັງສູ່ມື້ພິເສດຂອງຄົນນ່າຮັກ</h2>
         <div
           class="cd rv"
           role="timer"
@@ -66,8 +66,8 @@
       </section>
 
       <section class="sc" id="letter" hidden aria-labelledby="t2">
-        <h2 id="t2 lao" lang="lo" class="rv">
-          ຈົດໝາຍນ້ອຍໆ ເພື່ອທີ່ຮັກໂດຍສະເພາະ <i class="fa-solid fa-envelope"></i>
+        <h2 id="t2" lang="lo" class="rv">
+          ຈົດໝາຍນ້ອຍໆ ເພື່ອເຈົ້າໂດຍສະເພາະ <i class="fa-solid fa-envelope"></i>
         </h2>
         <div class="rv" id="ev">
           <button
@@ -84,17 +84,10 @@
         </div>
         <article class="paper" id="paper" hidden></article>
       </section>
-      
-      <section class="sc" id="stories" hidden aria-labelledby="t7">
-        <h2 id="t7" class="rv"><i data-lucide="sparkles" aria-hidden="true"></i> ເລື່ອງລາວນ້ອຍໆຂອງພວກເຮົາ</h2>
-        <p class="m rv">ແຕະທີ່ວົງມົນເພື່ອຮັບຊົມ.</p>
-        <div class="rings rv" id="rings" aria-label="Story circles"></div>
-      </section>
-
 
       <section class="sc" id="gal" hidden aria-labelledby="t3">
-        <h2 id="t3 lao" lang="lo" class="rv">
-          <i data-lucide="camera"></i> ຄວາມຊົງຈຳທີ່ສວຍງາມ
+        <h2 id="t3" lang="lo" class="rv">
+          <i data-lucide="camera"></i> ຮູບພາບທີ່ຖ່າຍໃຫ້ເຈົ້າ
         </h2>
         <div class="gal" id="gr"></div>
       </section>
@@ -178,25 +171,6 @@
           ></p>
           <button class="btn lao" lang="lo" id="cont">ດຳເນີນໄປຕໍ່ ♡</button>
         </div>
-      </section>
-
-      <section class="sc" id="voice" hidden aria-labelledby="t6">
-        <h2 id="t6" class="rv"><i data-lucide="mic" aria-hidden="true"></i> ຂໍ້ຄວາມສຽງສຳລັບເຈົ້າ</h2>
-        <p class="m rv">ກົດຫຼິ້ນແລ້ວຟັງເດີ້ — ອັນນີ້ຕັ້ງໃຈໃຫ້ເຈົ້າໄດ້ຍິນ.</p>
-        <div class="vc card rv" id="vc">
-          <button class="ib vb" id="vb" aria-label="Play voice message" disabled>
-            <i class="p1" data-lucide="play" aria-hidden="true">▶</i>
-            <i class="p2" data-lucide="pause" aria-hidden="true">⏸</i>
-          </button>
-          <div class="wr">
-            <div class="wv" id="wv" aria-hidden="true"></div>
-            <input class="vs" id="vs" type="range" min="0" max="1000" value="0" aria-label="Seek voice message" disabled />
-          </div>
-          <span class="vt" id="vt">0:00</span>
-        </div>
-        <p class="m" id="vcap"></p>
-        <audio id="vo" preload="metadata"></audio>
-        <button class="btn lao" lang="lo" id="voice-cont">ດຳເນີນໄປຕໍ່ ♡</button>
       </section>
 
       <section class="sc" id="fin" hidden aria-labelledby="t5">
@@ -285,22 +259,6 @@
       </section>
     </main>
 
-    <dialog class="story-dialog" id="story-dialog" aria-labelledby="story-title">
-      <div class="story-card">
-        <div class="story-progress" id="story-progress" aria-hidden="true"></div>
-        <button class="story-close" id="story-close" type="button" aria-label="Close story">
-          <i data-lucide="x" aria-hidden="true"></i>
-        </button>
-        <h3 class="story-title" id="story-title"></h3>
-        <img class="story-image" id="story-image" alt="" hidden />
-        <p class="story-text" id="story-text"></p>
-        <div class="story-controls">
-          <button class="btn g" lang="lo" id="story-prev" type="button" aria-label="ສະໄລ້ກ່ອນໜ້າ">ກ່ອນໜ້າ</button>
-          <span class="story-count" id="story-count"></span>
-          <button class="btn lao" lang="lo" id="story-next" type="button" aria-label="ສະໄລ້ຕໍ່ໄປ">ຕໍ່ໄປ</button>
-        </div>
-      </div>
-    </dialog>
     <aside class="mp card" id="mp" aria-label="Birthday music player">
       <span class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></span>
       <span class="mt"

@@ -1,88 +1,70 @@
 /* ===== EDIT ME: everything personal lives in this block ===== */
 const C = {
-  name: "Sua Love",
+  name: "Kasia (ກ້າເຊ້ຍ)", // ← the name of the birthday person
   sender: "Kula",
-  birthday: "2026-11-21T00:00:00", // local time, YYYY-MM-DDTHH:MM:SS
-  youtubeId: "VIMnUzOV9Gs", // ← the part after v= in your song’s YouTube link
-  voice: {
-    src: "voice/WhatsApp Audio 2026-11-20 at 19.14.08.aac",
-    caption: "ຂໍ້ຄວາມນ້ອຍໆ, ດ້ວຍສຽງຂອງຂ້ອຍເອງ.",
-    wave: [
-      59, 78, 79, 73, 81, 68, 78, 53, 81, 63, 57, 68, 66, 56, 55, 70, 66,
-      64, 71, 58, 64, 68, 62, 69, 67, 74, 72, 58, 75, 63, 60, 47, 40, 72,
-      54, 62, 49, 72, 100, 85, 58, 64, 56, 78, 56, 68, 42, 53,
-    ],
-  },
+  birthday: "2026-12-23T00:00:00", // local time, YYYY-MM-DDTHH:MM:SS
+  youtubeId: "OYPiXBIgvJ8", // ← the part after v= in your song’s YouTube link
   compliments: ["ສວຍງາມ", "ໃຈດີ", "ພິເສດ", "ໜ້າຮັກ", "ຄວາມຮັກ"],
   letter: [
-    "Happy birthday ເດີທີ່ີຮັກ, ຂ້ອຍຮູ້ສືກດີໃຈທີ່ໄດ້ພົບເຈົ້າ.ເຈົ້າປຽບເໝືອນທຸກສິ່ງທຸກຢ່າງສຳລັບຂ້ອຍ,ຕອນທີ່ຂ້ອຍໂທຫາລົມກັບເຈົ້າຂ້ອຍຮູ້ສືກດີໃຈແຮງແລະຄິດຮອດທຸກຄັ້ງທີ່ໄດ້ລົມກັນ.ຂ້ອຍຍັງຈື່ຕອນທີ່ເຮົາພົບກັນແລກໆຈົນຮອດທຸກມື້ນີ້,ເມື່ອຂ້ອຍໄດ້ຢູ່ນຳເຈົ້າເຈົ້າຄືໂລກທັງໃບຂອງຂ້ອຍແລະເປັນປອດທີ່ເຮັດໃຫ້ຂ້ອຍຮູ້ສືກປອດໄພຕະຫຼອດ.ສຸດທ້າຍນີ້ຂ້ອຍຢາກບອກວ່າຮັກເດີທຮຮັກທີ່ສຸດສຸດເລີຍ,ວັນເກີດປີນີ້ກໍ່ສຸຂະພາບແຂງແຮງ,ໂລກໄພໄຂ່ເຈັບບໍ່ຕ້ອງມີແລະສັນຍາຊີຮັກເຈົ້າຕະຫຼອດໄປ.Happy birthday My dear",
+    "Happy birthday ເດີກ້າເຊ້ຍ 15 ປີແຍ້ວ, ຂ້ອຍຢາກຂໍໃຫ້ປີນີ້ເປັນປີທີ່ເຈົ້າມີຄວາມສຸກ, ສຸຂະພາບແຂງແຮງ, ໂລກໄພໄຂ້ເຈັບກໍ່ບໍ່ຕ້ອງມີ, ເຮັດສິ່ງໃດກໍ່ຂໍໃຫ້ປະສົບຜົນສຳເລັດຕາມຄວາມຝັນຂອງຕົນເອງບໍ່ວ່າຈະເປັນການໄດ້ໄປຮຽນຢູ່ປະເທດຈີນ, ໄດ້ເປັນທະນາຍຄວາມໃນອະນາຄົດ ແລະ ເປັນຄວາມພາກພູມໃຈຂອງພໍ່ແມ່.",
   ],
   photos: [
     // src: a data: URI or a URL you host yourself; leave "" for a placeholder
-    { src: "Images/IMG_8051.JPEG", caption: "05/06/2026" },
-    { src: "Images/IMG_9252.JPEG", caption: "29/06/2026" },
-    { src: "Images/IMG_0286.JPEG", caption: "16/07/2026" },
-    { src: "Images/IMG_0994.JPEG", caption: "08/08/2026" },
     {
-      src: "Images/WhatsApp Image 2026-11-20 at 21.59.52.jpeg",
-      caption: "19/08/2026",
+      src: "Images/WhatsApp Image 2026-12-20 at 15.09.52.jpeg",
+      caption: "09/12/2026",
     },
     {
-      src: "Images/WhatsApp Image 2026-11-20 at 21.59.23.jpeg",
-      caption: "25/08/2026",
+      src: "Images/WhatsApp Image 2026-12-20 at 15.09.52 (1).jpeg",
+      caption: "09/12/2026",
     },
     {
-      src: "Images/WhatsApp Image 2026-11-20 at 21.43.03 (1).jpeg",
-      caption: "26/08/2026",
+      src: "Images/WhatsApp Image 2026-12-20 at 15.09.52 (2).jpeg",
+      caption: "09/12/2026",
     },
     {
-      src: "Images/WhatsApp Image 2026-11-20 at 21.43.03.jpeg",
-      caption: "27/08/2026",
-    },
-  ],
-  stories: [
-    {
-      title: "ຈຸດເລີ່ມຕົ້ນຂອງພວກເຮົາ",
-      icon: "heart",
-      slides: [
-        { text: "ຈຸດເລີ່ມຕົ້ນແມ່ນໃນປີ2025ໃນຊ່ວງພັກແລ້ງ,ເຊີ່ງຕອນນັ້ນເຈົ້າໄດ້ມີໂອກາດມາຮຽນເພີ່ມຢູ່ຫຼວງພະບາງ." },
-        { text: "ໃນມື້ນັ້ນຂ້ອຍພົບເຈົ້າແລກໆຮູ້ບໍ່ວ່າຂ້ອຍໄດ້ແອບຮັກມັກເຈົ້າຕັ້ງແຕ່ມື້ນັ້ນມາ.ຈົນວັນໜື່ງຂ້ອຍໄດ້ມີໂອກາດໄປຮັບເຈົ້າໄປອ້າຍໜູນ້ອຍ." },
-        { text: "ຈຸດນີ້ຈື່ງເຮັດໃຫ້ຂ້ອຍໄດ້ຮູ້ຈັກເຈົ້າແລະເປັນຈຸດເລີ່ມຕົ້ນຂອງເຮົາ2ຄົນ." },
-      ],
+      src: "Images/WhatsApp Image 2026-12-20 at 15.38.55.jpeg",
+      caption: "10/12/2026",
     },
     {
-      title: "ຊ່ວງເວລານ້ອຍໆ",
-      icon: "camera",
-      slides: [
-        { text: "ຂ້ອຍຍັງຈື່ຕອນທີ່ເກົາຊື່ຫຼົງທາງແລະຂ້ອຍເຫັນເຈົ້າເປັນຄົນໃສ່ໃຈແຮງ55+." },
-        { text: "ຈຸດນີ້ເຮັດໃຫ້ຂ້ອຍບໍ່ມີວັນລືມໃນມື້ນັ້ນວ່າເຈົ້າເປັນຄົນໃສ່ໃຈປານໃດ." },
-      ],
+      src: "Images/WhatsApp Image 2026-12-20 at 15.38.55 (1).jpeg",
+      caption: "10/12/2026",
     },
     {
-      title: "ເປັນຫຍັງເຈົ້າຈຶ່ງພິເສດ",
-      icon: "sparkles",
-      slides: [
-        { text: "ເຫດຜົນທີ່ເຈົ້າພິເສດກວ່າຄົນອື່ນແມ່ນການທີ່ຂ້ອຍໄດ້ຮູ້ຈັກເຈົ້າແລະເຈົ້າໄດ້ເລືອກເຂົາມາເຮັດໃຫ້ຫຼາຍໆຢ່າງດີຂື້ນ" },
-        { text: "ເຊັ່ນ:ຕອນທີ່ຂ້ອຍເປັນ Introver ເຈົ້າກໍ່ເຂົ້າມາເຮັດໃຫ້ຂ້ອຍກ້າສະແດງອອກແລະຕອນທີ່ຂ້ອຍເປັນສຸຂະພາບຈິດການໄດ້ຢູ່ກັບເຈົ້າເຮັດໃຫ້ສຸຂະພາບຈິດຂອງຂ້ອບຫາຍໄປ." },
-        { text: "ດັ່ງນັ້ນ,ເຈົ້າຈື່ງພິເສດກວ່າຄົນອື່ນແລະເປັນຄົນທີ່ຂ້ອຍຈະຮັກຕະຫຼອດໄປ." },
-      ],
+      src: "Images/WhatsApp Image 2026-12-20 at 15.38.55 (2).jpeg",
+      caption: "10/12/2026",
     },
     {
-      title: "ຄຳອວຍພອນຂອງຂ້ອຍ",
-      icon: "gift",
-      slides: [
-        { text: "ຂ້ອຍຂໍໃຫ້ທຮມີຄວາມສຸກ" },
-        { text: "ຂໍໃຫ້ຄວາມຝັນຂອງທຮເປັນຈິງຕະຫຼອດໄປ." },
-        { text: "ສຸດທ້າຍຂໍໃຫ້ເຮົາ2ຄົນມີກັນແລະກັນຈົນຮອດມື້ທີ່ເຮົາໄດ້ໄປ Switzerland 🤣😂" },
-      ],
+      src: "Images/WhatsApp Image 2026-12-20 at 15.06.30.jpeg",
+      caption: "11/12/2026",
+    },
+    {
+      src: "Images/WhatsApp Image 2026-12-20 at 15.06.27.jpeg",
+      caption: "11/12/2026",
+    },
+    {
+      src: "Images/WhatsApp Image 2026-12-20 at 15.06.31.jpeg",
+      caption: "11/12/2026",
+    },
+    {
+      src: "Images/Image.jpeg",
+      caption: "19/12/2026",
+    },
+    {
+      src: "Images/WhatsApp Image 2026-12-19 at 21.17.58 1.jpeg",
+      caption: "19/12/2026",
+    },
+    {
+      src: "Images/Images.jpeg",
+      caption: "19/12/2026",
     },
   ],
   giftMessage:
-    "ທີ່ຮັກຂອບໃຈເດີທີ່ເປັນແຟນທີ່ດີໃຫ້ຂ້ອຍ.ທຸກສິ່ງທຸກຢ່າງທີ່ໃຫ້ເຈົ້າສົມຄວນທີ່ຈະໄດ້ຮັບແລະມື້ນີ້,ຂ້ອຍບໍ່ໄດ້ມີຫຍັງຫຼາຍໃຫ້,ຂ້ອຍມີແຕ່ເວັບໄຊນີ້ໃຫ້ເຈົ້າ.ຫວັງວ່າເຈົ້າຈະມັກຂອງຂວັນທີ່ຂ້ອຍໃຫ້ນະຮັກເດີ.",
-  surprise: "ການໄດ້ຮັກເຈົ້າຄືສ່ວນທີ່ຂ້ອຍມັກທີ່ສຸດໃນທຸກໆມື້.",
+    "ຂ້ອຍຮູ້ສຶກດີໃຈທີ່ໄດ້ຮູ້ຈັກເຈົ້າ ແລະ ຢາກເປັນຜູ້ໜື່ງທີ່ໄດ້ເປັນສ່ວນຮ່ວມໃນຄວາມຝັນຂອງເຈົ້າ. ຂ້ອຍຈື່ງໄດ້ສ້າງເວັບໄຊນ້ອຍໆນີ້ໃຫ້ເຈົ້າ ເຖີງມັນຈະເປັນສິ່ງນ້ອຍໆ ແຕ່ ຢາກບອກໃຫ້ຮູ້ວ່າມັນມາຈາກຄວາມພະຍາຍາມຂອງຂ້ອຍ ທີ່ຢາກຈະສ້າງໃຫ້ເຈົ້າຮູ້ວ່າ ຂ້ອຍຢາກຢູ່ຈຸດນີ້ສະໜັບສະໜູນເຈົ້າ.",
+  surprise: "ຢາກເປັນຜູ້ໜື່ງໄດ້ສະໜັບສະໜູນເຈົ້າໃນທຸກໆວັນ.",
   finalWishes:
-    "ຂໍໃຫ້ປີນີ້ທຮເຕັມໄດ້ດ້ວຍຄວາມສຸກ,ຮອຍຍີ້ມແລະໂຊກດີຕະຫຼອດໄປ.",
-  finalNote: "Happy birthday, my love. I love you always.",
+    "ຂໍໃຫ້ປີນີ້ຄົນເກັ່ງເຕັມໄປດ້ວຍຄວາມສຸກ,ຮອຍຍີ້ມ ແລະ ໂຊກດີຕະຫຼອດໄປ.",
+  finalNote: "Happy birthday Kasia (ກ້າເຊ້ຍ). I always be here with you .",
 };
 /* ===== end of config ===== */
 const $ = (i) => document.getElementById(i),
@@ -120,167 +102,6 @@ $("gr").innerHTML = C.photos
   .join("");
 addEventListener("load", () => window.lucide && lucide.createIcons());
 
-/* voice message player */
-const voiceAudio = $("vo"),
-  voiceButton = $("vb"),
-  voiceSeek = $("vs"),
-  voiceTime = $("vt"),
-  voiceWave = $("wv"),
-  voiceCard = $("vc"),
-  voiceCaption = $("vcap");
-voiceWave.innerHTML = C.voice.wave
-  .map((height) => `<i style="--bar-height:${height}%"></i>`)
-  .join("");
-const voiceClock = (seconds) => {
-  const s = Number.isFinite(seconds) && seconds > 0 ? Math.floor(seconds) : 0;
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-};
-const updateVoicePlayer = () => {
-  const duration = voiceAudio.duration,
-    progress = Number.isFinite(duration) && duration > 0 ? voiceAudio.currentTime / duration : 0,
-    bars = voiceWave.children;
-  voiceSeek.value = String(Math.round(progress * 1000));
-  voiceTime.textContent = voiceClock(voiceAudio.currentTime);
-  Array.from(bars).forEach((bar, i) =>
-    bar.classList.toggle("played", (i + 1) / bars.length <= progress),
-  );
-};
-voiceButton.addEventListener("click", async () => {
-  if (voiceAudio.paused) {
-    try {
-      await voiceAudio.play();
-    } catch {
-      voiceCaption.textContent = "The voice message could not be played.";
-    }
-  } else {
-    voiceAudio.pause();
-  }
-});
-voiceAudio.addEventListener("play", () => {
-  voiceCard.classList.add("on");
-  voiceButton.setAttribute("aria-label", "Pause voice message");
-});
-voiceAudio.addEventListener("pause", () => {
-  voiceCard.classList.remove("on");
-  voiceButton.setAttribute("aria-label", "Play voice message");
-});
-voiceAudio.addEventListener("ended", () => {
-  updateVoicePlayer();
-  voiceCard.classList.remove("on");
-  voiceButton.setAttribute("aria-label", "Play voice message");
-});
-voiceAudio.addEventListener("loadedmetadata", updateVoicePlayer);
-voiceAudio.addEventListener("durationchange", updateVoicePlayer);
-voiceAudio.addEventListener("timeupdate", updateVoicePlayer);
-voiceAudio.addEventListener("error", () => {
-  voiceButton.disabled = true;
-  voiceSeek.disabled = true;
-  voiceCaption.textContent = "The voice recording could not be loaded.";
-});
-voiceSeek.addEventListener("input", () => {
-  if (Number.isFinite(voiceAudio.duration) && voiceAudio.duration > 0) {
-    voiceAudio.currentTime = (Number(voiceSeek.value) / 1000) * voiceAudio.duration;
-  }
-});
-if (C.voice.src.trim()) {
-  voiceAudio.src = C.voice.src.trim();
-  voiceButton.disabled = false;
-  voiceSeek.disabled = false;
-  voiceCaption.textContent = C.voice.caption;
-} else {
-  voiceCaption.textContent = C.voice.caption || "Add a recording path to voice.src to enable playback.";
-}
-/* story circles and slide viewer */
-const isLaoText = (text) => /[\u0E80-\u0EFF]/.test(text);
-const storyRings = $("rings"),
-  storyDialog = $("story-dialog"),
-  storyTitle = $("story-title"),
-  storyImage = $("story-image"),
-  storyText = $("story-text"),
-  storyProgress = $("story-progress"),
-  storyCount = $("story-count"),
-  storyPrev = $("story-prev"),
-  storyNext = $("story-next"),
-  storyClose = $("story-close");
-storyRings.innerHTML = C.stories
-  .map(
-    (story, i) =>
-      `<button class="ring" type="button" data-story="${i}" aria-label="Open story: ${esc(story.title)}"><span class="ring-art"><i data-lucide="${esc(story.icon || "heart")}" aria-hidden="true"></i></span><span class="ring-label"${isLaoText(story.title) ? ' lang="lo"' : ""}>${esc(story.title)}</span></button>`,
-  )
-  .join("");
-let storyIndex = 0,
-  storySlideIndex = 0,
-  storyReturnFocus = null;
-function renderStory() {
-  const story = C.stories[storyIndex],
-    slide = story.slides[storySlideIndex];
-  storyTitle.textContent = story.title;
-  if (isLaoText(story.title)) storyTitle.setAttribute("lang", "lo");
-  else storyTitle.removeAttribute("lang");
-  storyText.textContent = slide.text;
-  if (isLaoText(slide.text)) storyText.setAttribute("lang", "lo");
-  else storyText.removeAttribute("lang");
-  storyImage.hidden = !slide.img;
-  if (slide.img) {
-    storyImage.src = slide.img;
-    storyImage.alt = story.title;
-  } else {
-    storyImage.removeAttribute("src");
-    storyImage.alt = "";
-  }
-  storyProgress.innerHTML = story.slides
-    .map((_, i) => `<span class="${i < storySlideIndex ? "done" : i === storySlideIndex ? "current" : ""}"></span>`)
-    .join("");
-  storyCount.textContent = `${storySlideIndex + 1} / ${story.slides.length}`;
-  storyPrev.disabled = storyIndex === 0 && storySlideIndex === 0;
-  const isLastStorySlide =
-    storyIndex === C.stories.length - 1 && storySlideIndex === story.slides.length - 1;
-  storyNext.textContent = isLastStorySlide ? "ຈົບ" : "ຕໍ່ໄປ";
-  storyNext.setAttribute(
-    "aria-label",
-    isLastStorySlide ? "ຈົບເລື່ອງ" : "ສະໄລ້ຕໍ່ໄປ",
-  );
-}
-function openStory(index, trigger) {
-  storyIndex = index;
-  storySlideIndex = 0;
-  storyReturnFocus = trigger;
-  renderStory();
-  storyDialog.showModal();
-  storyClose.focus();
-}
-function moveStory(direction) {
-  const story = C.stories[storyIndex];
-  if (direction > 0 && storySlideIndex === story.slides.length - 1) {
-    if (storyIndex === C.stories.length - 1) {
-      storyDialog.close();
-      return;
-    }
-    storyIndex++;
-    storySlideIndex = 0;
-  } else if (direction < 0 && storySlideIndex === 0) {
-    if (storyIndex === 0) return;
-    storyIndex--;
-    storySlideIndex = C.stories[storyIndex].slides.length - 1;
-  } else {
-    storySlideIndex += direction;
-  }
-  renderStory();
-}
-storyRings.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-story]");
-  if (button) openStory(Number(button.dataset.story), button);
-});
-storyPrev.addEventListener("click", () => moveStory(-1));
-storyNext.addEventListener("click", () => moveStory(1));
-storyClose.addEventListener("click", () => storyDialog.close());
-storyDialog.addEventListener("click", (event) => {
-  if (event.target === storyDialog) storyDialog.close();
-});
-storyDialog.addEventListener("close", () => {
-  if (storyReturnFocus) storyReturnFocus.focus();
-  storyReturnFocus = null;
-});
 /* scroll reveal */
 const io =
   "IntersectionObserver" in window
@@ -420,7 +241,7 @@ function show(id) {
   );
 }
 $("ob").onclick = () => {
-  ["count", "letter", "stories", "gal", "gift"].forEach((i) => ($(i).hidden = false));
+  ["count", "letter", "gal", "gift"].forEach((i) => ($(i).hidden = false));
   show("count");
   confetti(70, 0.5, 0.45);
 };
@@ -553,17 +374,13 @@ function finale() {
   );
 }
 $("cont").onclick = () => {
-  show("voice");
-};
-$("voice-cont").onclick = () => {
-  voiceAudio.pause();
   show("fin");
   setTimeout(finale, 700);
 };
 $("again").onclick = () => {
   clearInterval(fz);
   done = 0;
-  ["count", "letter", "stories", "gal", "gift", "voice", "fin"].forEach(
+  ["count", "letter", "gal", "gift", "fin"].forEach(
     (i) => ($(i).hidden = true),
   );
   $("ev").hidden = false;
@@ -574,14 +391,12 @@ $("again").onclick = () => {
   $("gift").classList.remove("open");
   $("og").hidden = false;
   ["msg", "sur"].forEach((i) => ($(i).hidden = true));
-  voiceAudio.pause();
-  if (C.voice.src.trim()) voiceAudio.currentTime = 0;
   $("fn").textContent = "";
   $$(".rv").forEach((e) => e.classList.remove("in"));
   scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" });
 };
 
-/* music: YouTube iframe driven through its postMessage API (no autoplay; needs a tap) */
+/* music: YouTube iframe driven through its postMessage API */
 const yt = $("yt"),
   vol = $("vol");
 let ready = 0,
@@ -646,3 +461,10 @@ function setMusic(x) {
 }
 $("pb").onclick = $("hm").onclick = () => setMusic(!on);
 vol.oninput = () => cmd("setVolume", [+vol.value]);
+document.addEventListener(
+  "click",
+  () => {
+    if (!want) setMusic(true);
+  },
+  { once: true },
+);
