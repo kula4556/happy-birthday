@@ -755,6 +755,59 @@ h2 {
   animation: none !important;
 }
 @media (max-width: 480px) {
+  #gal {
+    width: 100%;
+  }
+  #gal h2 {
+    max-width: 300px;
+  }
+  .gal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .gal figure {
+    min-width: 0;
+  }
+  .ph {
+    padding: 6px 6px 8px;
+    border-radius: 16px;
+    transform: none;
+  }
+  .ph:hover,
+  .ph:focus-visible {
+    transform: translateY(-3px);
+  }
+  .im {
+    border-radius: 12px;
+  }
+  .ph img {
+    aspect-ratio: 4 / 5;
+  }
+  .cp {
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+  }
+  #lbx {
+    padding: 4rem 0.65rem 5.5rem;
+  }
+  #lbx figure {
+    width: 100%;
+  }
+  #lbx img {
+    width: 100%;
+    max-height: 68svh;
+    object-fit: contain;
+  }
+  .ln {
+    position: absolute;
+    bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+  #l0 {
+    left: calc(50% - 54px);
+  }
+  #l1 {
+    right: calc(50% - 54px);
+  }
   .mp {
     left: 12px;
     right: 12px;
@@ -762,6 +815,15 @@ h2 {
   }
   .vol input {
     width: 52px;
+  }
+}
+@media (max-width: 340px) {
+  .gal {
+    grid-template-columns: 1fr;
+  }
+  .ph {
+    max-width: 230px;
+    margin-inline: auto;
   }
 }
 #yt {
